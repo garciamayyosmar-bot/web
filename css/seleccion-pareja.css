@@ -1,0 +1,168 @@
+/* ---------------------- */
+/* ESTILO GENERAL DEL JUEGO */
+/* ---------------------- */
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: radial-gradient(circle at top left, #fceabb, #f8b500, #f6e27a);
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  animation: bgAnim 10s infinite alternate;
+}
+
+@keyframes bgAnim {
+  0% { background-position: top left; }
+  100% { background-position: bottom right; }
+}
+
+.juego-container {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 20px;
+  max-width: 650px;
+  margin: 20px auto;
+  box-shadow: 0 0 25px rgba(0,0,0,0.2);
+  animation: fadeIn 1s ease;
+}
+
+/* ---------------------- */
+/* ENCABEZADOS Y TEXTO */
+/* ---------------------- */
+h1 {
+  color: #ff6f61;
+  margin-bottom: 15px;
+}
+
+#nivel-indicador {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #4a90e2;
+}
+
+#pregunta {
+  font-size: 28px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+#resultado {
+  font-size: 20px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ---------------------- */
+/* BOTONES DE OPCIONES */
+/* ---------------------- */
+#opciones button {
+  background-color: #ffd966;
+  border: none;
+  padding: 15px 20px;
+  margin: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 15px;
+  transition: transform 0.2s, background 0.2s;
+  cursor: pointer;
+}
+
+#opciones button:hover {
+  transform: scale(1.1);
+  background-color: #ffcc33;
+}
+
+/* ---------------------- */
+/* MASCOTA ANIMADA */
+/* ---------------------- */
+.mascota {
+  font-size: 50px;
+  display: none;
+  margin-top: 20px;
+  animation: bounce 1s infinite;
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* ---------------------- */
+/* RESUMEN FINAL */
+/* ---------------------- */
+#resumen-final {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#resumen-final h2 {
+  color: #ff6f61;
+}
+
+#resumen-final p {
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+/* ---------------------- */
+/* BOTONES PRINCIPALES */
+/* ---------------------- */
+.btn {
+  margin: 10px 5px 0 5px;
+  padding: 12px 22px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+/* Hover general */
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Botón Volver a Juegos */
+#volver {
+  background-color: #58c6a3;
+}
+
+#volver:hover {
+  background-color: #469c84;
+}
+
+/* Botón Volver al Inicio */
+#inicio {
+  background-color: #4a90e2;
+}
+
+#inicio:hover {
+  background-color: #357ab8;
+}
+
+/* Botón Reiniciar */
+#reiniciar {
+  background-color: #f5a623;
+}
+
+#reiniciar:hover {
+  background-color: #d78e1e;
+}
+
+/* ---------------------- */
+/* OCULTO */
+.oculto {
+  display: none;
+}
+
+/* ---------------------- */
+/* ANIMACIONES */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

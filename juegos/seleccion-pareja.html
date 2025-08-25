@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Selecciona la pareja correcta</title>
+  <link rel="stylesheet" href="../css/seleccion-pareja.css">
+</head>
+<body>
+  <div class="juego-container">
+    <h1>Selecciona la respuesta correcta</h1>
+    <div id="nivel-indicador">Nivel 1</div>
+    <div id="pregunta"></div>
+    <div id="opciones"></div>
+    <div id="resultado"></div>
+
+    <div id="resumen-final" class="oculto">
+      <h2>¡Muy bien!</h2>
+      <p>Aciertos: <span id="aciertos"></span></p>
+      <p>Errores: <span id="errores"></span></p>
+      <div id="respuestas-malas"></div>
+      <div id="respuestas-buenas"></div>
+    </div>
+
+    <div class="mascota" id="mascota">🎉 ¡Lo lograste!</div>
+
+    <!-- Botones nuevos -->
+    <button id="inicio" class="btn" onclick="location.href='../paginas/Juegos.html'">
+    🔙 Volver a Juegos
+    </button>
+
+    <button id="reiniciar" class="btn oculto" onclick="reiniciarJuego()">
+      Reiniciar
+    </button>
+  </div>
+
+  <audio id="sonido-bien" src="../sonidos/correcto.mp3"></audio>
+  <audio id="sonido-mal" src="../sonidos/error.mp3"></audio>
+
+  <script src="../js/seleccion-pareja.js"></script>
+</body>
+</html>

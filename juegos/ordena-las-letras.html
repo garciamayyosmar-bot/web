@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ordena las Letras</title>
+  <link rel="stylesheet" href="../css/ordena-las-letras.css">
+</head>
+<body>
+  <header>
+    <h1>Ordena las Letras</h1>
+    <p>Arrastra las letras para formar la palabra:</p>
+    <button id="btn-voz" class="btn-voz">🔊 Escuchar palabra</button>
+  </header>
+
+  <main>
+    <div id="zona-destino" class="zona" aria-label="Zona para armar la palabra"></div>
+    <div id="zona-origen" class="zona" aria-label="Letras desordenadas"></div>
+  </main>
+
+  <div id="controles">
+    <button id="btnVerificar" class="btn">✅ Verificar</button>
+
+    <!-- Botón nuevo: Volver al Inicio -->
+    <button id="inicio" class="btn" onclick="location.href='../paginas/Juegos.html'">
+    🔙 Volver a Juegos
+    </button>
+
+    <!-- Botón Reiniciar -->
+    <button id="reiniciar" class="btn oculto" onclick="reiniciarJuego()">Reiniciar</button>
+  </div>
+
+  <div id="mensaje" role="status" aria-live="polite"></div>
+  <div id="mascota" class="mascota oculto" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Audios de feedback -->
+  <audio id="sonido-acierto" src="../sonidos/correcto.mp3" preload="auto"></audio>
+  <audio id="sonido-error"  src="../sonidos/error.mp3" preload="auto"></audio>
+
+  <script src="../js/ordena-las-letras.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+body {
+  font-family: 'Comic Sans MS', sans-serif;
+  background-color: #f0f8ff;
+  margin: 0;
+  padding: 0;
+}
+
+.contenedor {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #4a90e2;
+}
+
+#instruccion {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+#letraObjetivo {
+  font-weight: bold;
+  color: #ff5722;
+}
+
+.juego {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.letra {
+  font-size: 2rem;
+  padding: 15px 20px;
+  background-color: #fff3cd;
+  border: 2px solid #f0ad4e;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.letra:hover {
+  background-color: #ffe8a1;
+  transform: scale(1.1);
+}
+
+.correcta {
+  background-color: #c8e6c9 !important;
+  border-color: #388e3c !important;
+}
+
+.incorrecta {
+  background-color: #ffcdd2 !important;
+  border-color: #d32f2f !important;
+}
+
+.temblor {
+  animation: shake 0.4s;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+}
+
+.progreso {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.letra-progreso {
+  font-size: 1.2rem;
+  padding: 5px 10px;
+  background-color: #eeeeee;
+  border-radius: 5px;
+  border: 2px solid #ccc;
+}
+
+.completada {
+  background-color: #b2ebf2;
+  border-color: #0097a7;
+}
+
+.boton {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.boton:hover {
+  background-color: #357abd;
+}
+
+.mensaje-final {
+  font-size: 1.5rem;
+  color: green;
+  margin-top: 15px;
+}
+
+.oculto {
+  display: none;
+}
+
+.mascota {
+  font-size: 2rem;
+  margin: 15px auto;
+  color: #ff9800;
+  animation: aplaudir 1s ease-in-out infinite;
+}
+
+@keyframes aplaudir {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #009688;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #00695c;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>🎧 Dictado de Palabras</title>
+  <link rel="stylesheet" href="../css/dictado-de-palabras.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎧 Dictado de Palabras</h1>
+
+    <div class="mascota" id="mascota">🐶</div>
+
+    <div class="panel-juego" id="panel-juego">
+      <p>Escucha y escribe la palabra:</p>
+      <button id="btnEscuchar" class="btn">🔊 Escuchar</button>
+      <input type="text" id="respuesta" placeholder="Escribe aquí..." />
+      <button id="btnVerificar" class="btn">Verificar</button>
+    </div>
+
+    <div id="resumen" class="oculto">
+      <h2>📊 Resumen de tu progreso</h2>
+      <div class="resumen-lista">
+        <div>
+          <h3>✅ Correctas</h3>
+          <ul id="lista-correctas"></ul>
+        </div>
+        <div>
+          <h3>❌ Incorrectas</h3>
+          <ul id="lista-incorrectas"></ul>
+        </div>
+      </div>
+
+    </div>
+
+    <button id="btnReiniciar" class="btn">🔄 Reiniciar</button>
+    <button id="btnLimpiar" class="btn">🧹 Limpiar Progreso</button>
+
+    <!-- Nuevo botón de Inicio -->
+    <button id="btnInicio" class="btn" onclick="location.href='../paginas/Juegos.html'">
+    🔙 Volver a Juegos
+    </button>
+
+    <!-- Sonidos -->
+    <audio id="sonido-acierto" src="../sonidos/correcto.mp3"></audio>
+    <audio id="sonido-error" src="../sonidos/error.mp3"></audio>
+  </div>
+
+  <script src="../js/dictado-de-palabras.js" defer></script>
+</body>
+</html>

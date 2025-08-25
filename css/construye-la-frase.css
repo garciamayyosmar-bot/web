@@ -1,0 +1,81 @@
+body {
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(135deg, #fceabb, #f8b500);
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #ff4081;
+  margin-bottom: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+#frase-container {
+  min-height: 60px;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 2px dashed #888;
+  border-radius: 10px;
+  background: #fff9c4;
+  font-size: 1.2rem;
+  min-height: 80px;
+}
+
+#palabras-container button {
+  margin: 8px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  background: #ffd54f;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#palabras-container button:hover {
+  transform: scale(1.1);
+}
+
+.mascota {
+  font-size: 3rem;
+  margin: 20px 0;
+  animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+  to {
+    transform: translateY(-10px);
+  }
+}
+
+.btn {
+  margin: 10px;
+  padding: 10px 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #388e3c;
+}
+
+.oculto {
+  display: none;
+}
+
+#resultado {
+  margin-top: 20px;
+  background: #fff3e0;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 1rem;
+}

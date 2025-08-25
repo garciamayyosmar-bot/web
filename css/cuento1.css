@@ -1,0 +1,49 @@
+body {
+  font-family: 'Comic Sans MS', cursive;
+  background: #fff3e0;
+  margin: 0;
+  padding: 20px;
+  animation: fadeIn 1.5s ease;
+}
+
+.cuento-container {
+  max-width: 700px;
+  margin: auto;
+  background: #fff8e1;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+h1 {
+  color: #ff7043;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.btn-volver {
+  margin-top: 20px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: none;
+  background: #ffe082;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-volver:hover {
+  background: #ffd54f;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aprender a Leer</title>
+  <link rel="stylesheet" href="css/inicio2.0.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">📘 Aprende a Leer</div>
+    <nav class="menu-superior">
+      <!-- ✅ Botón nuevo Acerca de (redirección a acerca_de.html) -->
+      <button id="acerca" class="btn" onclick="location.href='paginas/acerca_de.html'">ℹ️ Acerca de</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="mascota">
+        <img src="img/mascota.png" alt="Mascota" />
+        <div class="globo">¡Hola! Presiona la estrellita para comenzar</div>
+      </div>
+      <div class="estrella" id="startBtn">🌟</div>
+      <div class="audio-controls">
+        <button onclick="playIntro()">▶️ Escuchar</button>
+        <button onclick="pauseIntro()">⏸️ Detener</button>
+      </div>
+    </section>
+
+    <section class="contenido hidden">
+      <h2>Selecciona un juego presionando el cuadro</h2>
+      <div class="audio-controls">
+        <button onclick="playJuego()">▶️ Escuchar</button>
+        <button onclick="pauseJuego()">⏸️ Detener</button>
+      </div>
+
+      <div class="tarjetas">
+        <div class="tarjeta" onclick="location.href='paginas/Abecedario.html'">
+          🔤 <span>Abecedario</span>
+          <div class="audio-controls">
+            <button onclick="playAbecedario(event)">▶️</button>
+            <button onclick="pauseAbecedario(event)">⏸️</button>
+          </div>
+        </div>
+
+        <div class="tarjeta" onclick="location.href='paginas/Juegos.html'">
+          🎲 <span>Juegos Divertidos</span>
+          <div class="audio-controls">
+            <button onclick="playJuegos(event)">▶️</button>
+            <button onclick="pauseJuegos(event)">⏸️</button>
+          </div>
+        </div>
+
+        <div class="tarjeta" onclick="playCuentosConRedireccion(event)">
+          📖 <span>Cuentos</span>
+          <div class="audio-controls">
+            <button onclick="playCuentos(event)">▶️</button>
+            <button onclick="pauseCuentos(event)">⏸️</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🔵 BOTÓN IR AL INICIO -->
+      <div style="margin-top: 30px;">
+        <button class="btn-inicio" onclick="location.reload()">🏠 Ir al inicio</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Aprende a Leer - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="js/inicio.js"></script>
+</body>
+</html>

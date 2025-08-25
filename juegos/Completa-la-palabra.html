@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Completa la Palabra</title>
+  <link rel="stylesheet" href="../css/Completa-la-palabra.css" />
+</head>
+<body>
+  <div class="juego-container">
+    <h1>🔤 Completa la palabra</h1>
+
+    <div class="pregunta">
+      <div class="icono" id="icono">🍌</div>
+      <div class="palabra" id="palabra"></div>
+      <div class="opciones" id="opciones"></div>
+    </div>
+
+    <div class="mascota" id="mascota">🐶</div>
+    <div class="feedback" id="feedback"></div>
+
+    <button id="siguiente" class="btn oculto">Siguiente</button>
+    <button id="reiniciar" class="btn oculto" onclick="reiniciarJuego()">Reiniciar</button>
+    <button id="volver" class="btn oculto" onclick="location.href='../paginas/Juegos.html'">Volver a Juegos</button>
+
+    <!-- Botón nuevo: Volver al Inicio -->
+    <button id="inicio" class="btn" onclick="location.href='../paginas/Juegos.html'">
+    🔙 Volver a Juegos
+    </button>
+
+    <div class="resumen oculto" id="resumen">
+      <h2>Resumen</h2>
+      <p>✅ Correctas: <span id="buenas"></span></p>
+      <p>❌ Incorrectas: <span id="malas"></span></p>
+    </div>
+  </div>
+
+  <audio id="sonido-acierto" src="../sonidos/correcto.mp3" preload="auto"></audio>
+  <audio id="sonido-error" src="../sonidos/error.mp3" preload="auto"></audio>
+
+  <script src="../js/Completa-la-palabra.js"></script>
+</body>
+</html>

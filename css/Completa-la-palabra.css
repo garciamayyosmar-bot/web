@@ -1,0 +1,88 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(to top, #e0f7fa, #fff);
+  text-align: center;
+  padding: 20px;
+  color: #333;
+}
+
+.juego-container {
+  max-width: 600px;
+  margin: auto;
+  background: #ffffffcc;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px #90caf9;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.icono {
+  font-size: 3rem;
+  margin: 10px;
+}
+
+.palabra {
+  font-size: 2rem;
+  letter-spacing: 8px;
+  margin-bottom: 10px;
+}
+
+.opciones {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.opciones button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 12px;
+  background-color: #aed581;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.opciones button:hover {
+  background-color: #81c784;
+}
+
+.btn {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#volver {
+  background-color: #ffcc80;
+}
+
+#reiniciar {
+  background-color: #f48fb1;
+}
+
+#siguiente {
+  background-color: #90caf9;
+}
+
+.feedback {
+  margin: 15px;
+  font-size: 1.3rem;
+}
+
+.mascota {
+  font-size: 2.5rem;
+  margin: 10px;
+}
+
+.oculto {
+  display: none;
+}

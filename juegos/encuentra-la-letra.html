@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Encuentra la Letra</title>
+  <link rel="stylesheet" href="../css/encuentra-la-letra.css" />
+  <style>
+    /* Estilo para el botón Volver */
+    .btn.volver {
+      margin-bottom: 1em;
+      background-color: #ffd966;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .btn.volver:hover {
+      background-color: #ffca3a;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>🎯 Encuentra la Letra</h1>
+
+    <!-- Botón visible para volver -->
+    <button class="btn volver" onclick="location.href='../paginas/Juegos.html'">⬅️ Volver a Juegos</button>
+
+    <p id="instruccion">Encuentra la letra: <span id="letraObjetivo"></span></p>
+    
+    <div id="juego" class="juego"></div>
+
+    <h2>Progreso</h2>
+    <div id="progreso" class="progreso"></div>
+
+    <button onclick="reiniciarJuego()" class="boton">🔁 Reiniciar</button>
+    
+    <p id="mensajeFinal" class="mensaje-final oculto">
+      ¡Felicidades! Has encontrado todas las letras. 🎉
+    </p>
+
+    <!-- Mascota animada -->
+    <div id="mascota" class="mascota oculto">👏 ¡Muy bien!</div>
+    
+    <!-- Botón oculto que se muestra al finalizar -->
+    <button
+      id="volver"
+      class="btn "
+      onclick="location.href='../paginas/Juegos.html'">🔙 Volver a Juegos</button>
+  </div>
+
+  <!-- Sonidos -->
+  <audio id="audio-correcto" src="../sonidos/correcto.mp3" preload="auto"></audio>
+  <audio id="audio-error" src="../sonidos/error.mp3" preload="auto"></audio>
+
+  <script src="../js/encuentra-la-letra.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abecedario Interactivo</title>
+  <link rel="stylesheet" href="../css/abecedario.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Abecedario Interactivo</h1>
+    <div id="mascota" class="icono">🐶</div>
+    <div class="letras" id="letrasContainer"></div>
+    <div id="infoBox" class="info-box">Haz clic en una letra</div>
+    <button id="felicitacion" class="felicitacion hidden">🎉 ¡Felicidades! Has completado el abecedario 🎉</button>
+    <a href="../inicio.html" class="volver hidden">🏠 Volver al inicio</a>
+    <button id="limpiarProgreso" class="limpiar">🧹 Limpiar progreso</button>
+  </div>
+  <audio id="musicaFondo" src="../sonidos/click.mp3" loop></audio>
+  <script src="../js/abecedario.js"></script>
+</body>
+</html>

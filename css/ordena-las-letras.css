@@ -1,0 +1,69 @@
+/* Reset básico */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  user-select: none;
+}
+
+header { text-align: center; margin-bottom: 1.5rem; animation: fadeInDown 0.8s ease forwards; }
+h1 { font-size: 2.4rem; text-shadow: 2px 2px 8px rgba(0,0,0,0.5); margin-bottom: 0.3rem; }
+header p { font-size: 1.1rem; margin-bottom: 0.8rem; }
+
+.btn-voz {
+  background: #ffec00; border: none; border-radius: 50px;
+  padding: 0.55rem 1.2rem; font-size: 1.05rem; cursor: pointer; color: #333; font-weight: 700;
+  box-shadow: 0 4px 12px rgba(255,236,0,0.6); transition: background 0.25s, transform 0.15s;
+}
+.btn-voz:hover { background: #ffd800; transform: scale(1.06); }
+
+#controles {
+  display: flex; gap: 0.6rem; flex-wrap: wrap; justify-content: center; margin-top: 1rem;
+}
+
+.btn {
+  padding: 0.6rem 1rem; font-size: 1rem; font-weight: 600;
+  background: #4a90e2; color: #fff; border: none; border-radius: 10px;
+  cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.2); transition: transform 0.15s, background 0.25s;
+}
+.btn:hover { background: #377bcc; transform: translateY(-1px); }
+
+main {
+  display: flex; flex-direction: column; align-items: center; gap: 1.2rem;
+  width: 100%; max-width: 760px;
+}
+
+.zona {
+  background: rgba(255,255,255,0.15);
+  border: 2px dashed #fff; border-radius: 15px; padding: 0.9rem;
+  min-height: 110px; width: 100%;
+  display: flex; align-items: center; justify-content: flex-start; gap: 0.8rem; flex-wrap: wrap;
+  box-shadow: 0 8px 20px rgba(255,255,255,0.1); transition: background-color 0.25s ease;
+}
+
+.zona.dragover { background-color: rgba(255,255,255,0.35); border-color: #ffec00; box-shadow: 0 0 15px 5px #ffec00; }
+
+.letra {
+  background: #ffec00; color: #333; font-weight: 800; font-size: 2rem;
+  width: 60px; height: 60px; border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(255,236,0,0.7);
+  display: flex; align-items: center; justify-content: center;
+  cursor: grab; user-select: none; transition: transform 0.2s, box-shadow 0.2s;
+}
+.letra:active { cursor: grabbing; transform: scale(1.1); box-shadow: 0 6px 20px rgba(255,236,0,1); }
+
+#mensaje {
+  margin-top: 1rem; font-size: 1.3rem; font-weight: 700; text-align: center; min-height: 28px; text-shadow: 1px 1px 4px #000;
+}
+
+.mascota { margin: 0.6rem auto 1.2rem; font-size: 1.8rem; color: #ffec00; text-align: center; }
+.oculto { display: none !important; }
+
+/* Animaciones pequeñas */
+@keyframes fadeInDown { from { opacity: 0; transform: translateY(-18px);} to { opacity: 1; transform: translateY(0);} }

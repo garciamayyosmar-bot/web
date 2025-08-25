@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(120deg, #ffd89b, #ffcc70, #f6e27a);
+  background-size: 400% 400%;
+  animation: fondoAnimado 10s ease infinite;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+@keyframes fondoAnimado {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  text-align: center;
+  animation: zoomIn 1.5s ease;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+  color: #ff6f61;
+}
+
+p {
+  font-size: 1.5em;
+  color: #555;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.3;
+  animation: flotar 10s infinite ease-in-out;
+}
+
+@keyframes flotar {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-30px); }
+  100% { transform: translateY(0px); }
+}
+
+.bubble1 { width: 80px; height: 80px; top: 10%; left: 20%; background: #fff; }
+.bubble2 { width: 60px; height: 60px; top: 70%; left: 10%; background: #ff9aa2; }
+.bubble3 { width: 100px; height: 100px; top: 40%; left: 75%; background: #ffdac1; }
+
+
+.volver {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 25px;
+  background-color: #ff6f61;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.volver:hover {
+  background-color: #e85b50;
+  transform: scale(1.05);
+}

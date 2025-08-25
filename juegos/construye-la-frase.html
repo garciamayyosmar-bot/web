@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Construye la Frase</title>
+  <link rel="stylesheet" href="../css/construye-la-frase.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>✏️ Construye la Frase</h1>
+    <div id="frase-container"></div>
+    <div id="palabras-container"></div>
+    <div id="mascota" class="mascota">🐶</div>
+    <div id="resultado" class="oculto"></div>
+    
+    <button id="reiniciar" class="btn">🔁 Reiniciar</button>
+  
+    <button id="inicio" class="btn" onclick="location.href='../paginas/Juegos.html'">
+    🔙 Volver a Juegos
+    </button>
+
+    <audio id="sonido-acierto" src="../sonidos/correcto.mp3"></audio>
+    <audio id="sonido-error" src="../sonidos/error.mp3"></audio>
+  </div>
+
+  <script src="../js/construye-la-frase.js"></script>
+</body>
+</html>
+
